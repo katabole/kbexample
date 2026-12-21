@@ -10,9 +10,9 @@
   "dependencies": {
     "@popperjs/core": "^2.11.8",
     "bootstrap": "^5.3.9",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   },
   "devDependencies": {
-    "sass": "^1.109.0"
+    "sass": "^2.1.0"
   }
 }
